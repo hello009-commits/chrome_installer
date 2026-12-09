@@ -1,0 +1,30 @@
+{
+    "win_stable_x64": {
+        "version": "159.0.8154.59",
+        "size": 543097256,
+        "sha1": "45ca8f02def4ac7653cc10bbd1d2f25a603f3ecc",
+        "sha256": "af10e9d69133d9c5c2bba2a5f12303eef5103dc5e538754c501e7a026711058f",
+        "urls": [
+            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
+            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
+            "http://dl.google.com/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
+            "https://dl.google.com/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
+            "http://www.google.com/dl/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe",
+            "https://www.google.com/dl/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe"
+        ]
+    },
+    "mac_stable_arm64": {
+        "version": "159.0.8154.59",
+        "size": 290811689,
+        "sha1": "740184213bd743ce7283b0c68026aa4258f0bc8a",
+        "sha256": "083b0fd33525dcbc5a695da315cbe83586798da6e80779547dc7a2a601da864a",
+        "urls": [
+            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/acsnmcfjbwohrn4nfhkyvfjnlwza_159.0.8154.59/GoogleChrome-159.0.8154.59.dmg",
+            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/acsnmcfjbwohrn4nfhkyvfjnlwza_159.0.8154.59/GoogleChrome-159.0.8154.59.dmg",
+            "http://dl.google.com/release2/chrome/acsnmcfjbwohrn4nfhkyvfjnlwza_159.0.8154.59/GoogleChrome-159.0.8154.59.dmg",
+            "https://dl.google.com/release2/chrome/acsnmcfjbwohrn4nfhkyvfjnlwza_159.0.8154.59/GoogleChrome-159.0.8154.59.dmg",
+            "http://www.google.com/dl/release2/chrome/acsnmcfjbwohrn4nfhkyvfjnlwza_159.0.8154.59/GoogleChrome-159.0.8154.59.dmg",
+            "https://www.google.com/dl/release2/chrome/acsnmcfjbwohrn4nfhkyvfjnlwza_159.0.8154.59/GoogleChrome-159.0.8154.59.dmg"
+        ]
+    }
+}
