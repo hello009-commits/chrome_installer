@@ -8,15 +8,15 @@ Stable release archive: https://github.com/Bush2021/chrome_installer/releases
 
 | Platform | Version | Size | SHA-256 | Download |
 |----------|---------|------|---------|----------|
-| **Windows x64** | `158.0.8127.108` | 512.97 MB | `40f774f330cd4a5b...` | [Download](https://dl.google.com/release2/chrome/ix64egnrqwfhwh52e73wysmu5i_158.0.8127.108/158.0.8127.108_chrome_installer_uncompressed.exe) |
-| **macOS ARM64** | `158.0.8127.108` | 275.88 MB | `425f7b5d01b23b1a...` | [Download](https://dl.google.com/release2/chrome/hgdum6wvjrbdpjcppwtitxcori_158.0.8127.108/GoogleChrome-158.0.8127.108.dmg) |
+| **Windows x64** | `159.0.8154.59` | 517.94 MB | `af10e9d69133d9c5...` | [Download](https://dl.google.com/release2/chrome/adxbapj2uufys6l6umeblsgbn3fq_159.0.8154.59/159.0.8154.59_chrome_installer_uncompressed.exe) |
+| **macOS ARM64** | `159.0.8154.59` | 277.34 MB | `083b0fd33525dcbc...` | [Download](https://dl.google.com/release2/chrome/acsnmcfjbwohrn4nfhkyvfjnlwza_159.0.8154.59/GoogleChrome-159.0.8154.59.dmg) |
 
 <details>
 <summary>Full SHA-256 (sha256sum -c)</summary>
 
 ```
-40f774f330cd4a5bb80bfb503219cecb3181016920d806da180786f44f9e7dfe  win_x64_158.0.8127.108_chrome_installer_uncompressed.exe
-425f7b5d01b23b1a4463e0b573933c18863f82983f4e9804e31a7c35ac568bb8  mac_arm64_GoogleChrome-158.0.8127.108.dmg
+af10e9d69133d9c5c2bba2a5f12303eef5103dc5e538754c501e7a026711058f  win_x64_159.0.8154.59_chrome_installer_uncompressed.exe
+083b0fd33525dcbc5a695da315cbe83586798da6e80779547dc7a2a601da864a  mac_arm64_GoogleChrome-159.0.8154.59.dmg
 ```
 
 </details>
