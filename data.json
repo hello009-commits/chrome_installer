@@ -1,30 +1,30 @@
 {
     "win_stable_x64": {
-        "version": "159.0.8154.108",
-        "size": 543071656,
-        "sha1": "49c962247d659318c79082b915886d32312f0a7e",
-        "sha256": "a011ce4370212db14f148a265ee1ac769f0cc5a528926218421a5b346f62cf76",
+        "version": "159.0.8154.113",
+        "size": 543382440,
+        "sha1": "1d7910f22b470977e619cc58711faf034cdbd33a",
+        "sha256": "4e16a0e8bc94b24c0218ddc69caf5cb1c053026f4d4249a242e65dc3e965137c",
         "urls": [
-            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
-            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
-            "http://dl.google.com/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
-            "https://dl.google.com/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
-            "http://www.google.com/dl/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe",
-            "https://www.google.com/dl/release2/chrome/la4lhznkcwaq2yxveqpoogwlhq_159.0.8154.108/159.0.8154.108_chrome_installer_uncompressed.exe"
+            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe",
+            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe",
+            "http://dl.google.com/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe",
+            "https://dl.google.com/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe",
+            "http://www.google.com/dl/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe",
+            "https://www.google.com/dl/release2/chrome/heozedttcijaqlsmbnaqw5ksja_159.0.8154.113/159.0.8154.113_chrome_installer_uncompressed.exe"
         ]
     },
     "mac_stable_arm64": {
-        "version": "159.0.8154.108",
-        "size": 291002326,
-        "sha1": "88addc047a741844dfcbac984d4f700aab8d5a9a",
-        "sha256": "afffa8d0d873b6236b1d60ddcbb38df8480b8dbbcb36ca810b18d76e02dc2ef4",
+        "version": "159.0.8154.113",
+        "size": 291132835,
+        "sha1": "799264fcd0cff83da0eb696d732a018c5ff23a22",
+        "sha256": "a4b3302405cf72a2b213a878506113bbcbf6b31785c1336622b12b97e8f6337c",
         "urls": [
-            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/adyw427vpw4om2faimd5t6gauaxq_159.0.8154.108/GoogleChrome-159.0.8154.108.dmg",
-            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/adyw427vpw4om2faimd5t6gauaxq_159.0.8154.108/GoogleChrome-159.0.8154.108.dmg",
-            "http://dl.google.com/release2/chrome/adyw427vpw4om2faimd5t6gauaxq_159.0.8154.108/GoogleChrome-159.0.8154.108.dmg",
-            "https://dl.google.com/release2/chrome/adyw427vpw4om2faimd5t6gauaxq_159.0.8154.108/GoogleChrome-159.0.8154.108.dmg",
-            "http://www.google.com/dl/release2/chrome/adyw427vpw4om2faimd5t6gauaxq_159.0.8154.108/GoogleChrome-159.0.8154.108.dmg",
-            "https://www.google.com/dl/release2/chrome/adyw427vpw4om2faimd5t6gauaxq_159.0.8154.108/GoogleChrome-159.0.8154.108.dmg"
+            "http://edgedl.me.gvt1.com/edgedl/release2/chrome/khtsgx7k5hrysnek3qemxf6x4a_159.0.8154.113/GoogleChrome-159.0.8154.113.dmg",
+            "https://edgedl.me.gvt1.com/edgedl/release2/chrome/khtsgx7k5hrysnek3qemxf6x4a_159.0.8154.113/GoogleChrome-159.0.8154.113.dmg",
+            "http://dl.google.com/release2/chrome/khtsgx7k5hrysnek3qemxf6x4a_159.0.8154.113/GoogleChrome-159.0.8154.113.dmg",
+            "https://dl.google.com/release2/chrome/khtsgx7k5hrysnek3qemxf6x4a_159.0.8154.113/GoogleChrome-159.0.8154.113.dmg",
+            "http://www.google.com/dl/release2/chrome/khtsgx7k5hrysnek3qemxf6x4a_159.0.8154.113/GoogleChrome-159.0.8154.113.dmg",
+            "https://www.google.com/dl/release2/chrome/khtsgx7k5hrysnek3qemxf6x4a_159.0.8154.113/GoogleChrome-159.0.8154.113.dmg"
         ]
     }
 }
